@@ -1,0 +1,15 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database
+/database/*.sqlite
+/database/*.sqlite3
+
+# Laravel runtime files
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/cache/*
+/bootstrap/cache/*.php
