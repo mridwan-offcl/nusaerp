@@ -1,0 +1,21 @@
+/* Warna dinamis (dipakai badge, tile kategori, dll). Dihasilkan otomatis. */
+.tone-indigo{--tone-solid:#6366f1;--tone-soft:color-mix(in srgb,#6366f1 13%,transparent);--tone-text:#4338ca}
+.dark .tone-indigo{--tone-text:#a5b4fc;--tone-soft:color-mix(in srgb,#6366f1 20%,transparent)}
+.tone-violet{--tone-solid:#8b5cf6;--tone-soft:color-mix(in srgb,#8b5cf6 13%,transparent);--tone-text:#6d28d9}
+.dark .tone-violet{--tone-text:#c4b5fd;--tone-soft:color-mix(in srgb,#8b5cf6 20%,transparent)}
+.tone-sky{--tone-solid:#0ea5e9;--tone-soft:color-mix(in srgb,#0ea5e9 13%,transparent);--tone-text:#0369a1}
+.dark .tone-sky{--tone-text:#7dd3fc;--tone-soft:color-mix(in srgb,#0ea5e9 20%,transparent)}
+.tone-emerald{--tone-solid:#10b981;--tone-soft:color-mix(in srgb,#10b981 13%,transparent);--tone-text:#047857}
+.dark .tone-emerald{--tone-text:#6ee7b7;--tone-soft:color-mix(in srgb,#10b981 20%,transparent)}
+.tone-amber{--tone-solid:#f59e0b;--tone-soft:color-mix(in srgb,#f59e0b 13%,transparent);--tone-text:#b45309}
+.dark .tone-amber{--tone-text:#fcd34d;--tone-soft:color-mix(in srgb,#f59e0b 20%,transparent)}
+.tone-rose{--tone-solid:#f43f5e;--tone-soft:color-mix(in srgb,#f43f5e 13%,transparent);--tone-text:#be123c}
+.dark .tone-rose{--tone-text:#fda4af;--tone-soft:color-mix(in srgb,#f43f5e 20%,transparent)}
+.tone-orange{--tone-solid:#f97316;--tone-soft:color-mix(in srgb,#f97316 13%,transparent);--tone-text:#c2410c}
+.dark .tone-orange{--tone-text:#fdba74;--tone-soft:color-mix(in srgb,#f97316 20%,transparent)}
+.tone-teal{--tone-solid:#14b8a6;--tone-soft:color-mix(in srgb,#14b8a6 13%,transparent);--tone-text:#0f766e}
+.dark .tone-teal{--tone-text:#5eead4;--tone-soft:color-mix(in srgb,#14b8a6 20%,transparent)}
+.tone-pink{--tone-solid:#ec4899;--tone-soft:color-mix(in srgb,#ec4899 13%,transparent);--tone-text:#be185d}
+.dark .tone-pink{--tone-text:#f9a8d4;--tone-soft:color-mix(in srgb,#ec4899 20%,transparent)}
+.tone-slate{--tone-solid:#64748b;--tone-soft:color-mix(in srgb,#64748b 13%,transparent);--tone-text:#475569}
+.dark .tone-slate{--tone-text:#cbd5e1;--tone-soft:color-mix(in srgb,#64748b 20%,transparent)}
